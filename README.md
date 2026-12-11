@@ -30,7 +30,7 @@ repository holds screenshots and a description of how it works.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     B[Browser] --> P[Cloudflare Pages<br/>React website]
     B --> T[Cloudflare Tunnel] --> A[Linux server<br/>Node.js API]
     A --> D[(SQLite)]
